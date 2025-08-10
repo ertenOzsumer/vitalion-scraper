@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+
+# Env
+.env
+.env.*
+
+# Logs/Artifacts
+logs/
+*.log
+tmp/
+reports/
+
+# Playwright
+playwright/.cache/
